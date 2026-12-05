@@ -1,12 +1,13 @@
-/*
- Copyright © 2021-2025 Petr Panteleyev <petr@panteleyev.org>
- SPDX-License-Identifier: BSD-2-Clause
- */
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 package org.panteleyev.jpackage;
 
 import static org.gradle.internal.os.OperatingSystem.current;
 
-abstract class OsUtil {
+final class OsUtil {
+    private OsUtil() {
+    }
+
     static boolean isWindows() {
         return current().isWindows();
     }

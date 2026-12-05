@@ -1,7 +1,5 @@
-/*
- Copyright © 2020-2025 Petr Panteleyev <petr@panteleyev.org>
- SPDX-License-Identifier: BSD-2-Clause
- */
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 package org.panteleyev.jpackage;
 
 public enum ImageType {

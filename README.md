@@ -1,11 +1,16 @@
 # JPackage Gradle Plugin
 
-Gradle plugin for [jpackage](https://openjdk.java.net/jeps/343) tool.
+[Gradle plugin](https://plugins.gradle.org/plugin/org.panteleyev.jpackageplugin) for [jpackage](https://openjdk.java.net/jeps/343) tool.
 
-[![License](https://www.panteleyev.org/badges/license-bsd-2.svg)](LICENSE)
-[![Gradle Plugin Portal](https://img.shields.io/maven-metadata/v/https/plugins.gradle.org/m2/org/panteleyev/jpackageplugin/org.panteleyev.jpackageplugin.gradle.plugin/maven-metadata.xml.svg?label=Gradle%20Plugin)](https://plugins.gradle.org/plugin/org.panteleyev.jpackageplugin)
-[![Gradle](https://img.shields.io/badge/Gradle-9.1.0%2B-green)](https://gradle.org/)
-[![JDK](https://www.panteleyev.org/badges/java-17.svg)](https://jdk.java.net/archive/)
+[![License](badges/license-mit.svg)](LICENSE)
+[![Gradle](badges/gradle-9.1.0.svg)](https://gradle.org/)
+[![JDK](badges/java-17.svg)](https://jdk.java.net/archive/)
+
+```kotlin
+plugins {
+    id("org.panteleyev.jpackageplugin") version "2.1.1"
+}
+```
 
 ## Finding jpackage
 

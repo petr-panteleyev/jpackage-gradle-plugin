@@ -1,5 +1,5 @@
-// Copyright © 2025-2026 Petr Panteleyev
-// SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 package org.panteleyev.jpackage;
 
 import org.gradle.api.GradleException;

@@ -1,10 +1,12 @@
-// Copyright © 2020-2026 Petr Panteleyev
-// SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
+import org.gradle.plugin.compatibility.compatibility
+
 group = "org.panteleyev"
-version = "2.1.0"
+version = "2.1.1"
 
 plugins {
-    id("com.gradle.plugin-publish") version "2.0.0"
+    alias(libs.plugins.gradle.publish)
 }
 
 repositories {
@@ -12,8 +14,8 @@ repositories {
 }
 
 dependencies {
-    testImplementation(junit.jupiter)
-    testRuntimeOnly(junit.platform.launcher)
+    testImplementation(libs.junit.jupiter)
+    testRuntimeOnly(libs.junit.platform.launcher)
 }
 
 java {
@@ -33,6 +35,12 @@ gradlePlugin {
             description = "A plugin that executes jpackage tool from JDK-14+"
             implementationClass = "org.panteleyev.jpackage.JPackageGradlePlugin"
             tags = listOf("jpackage")
+
+            compatibility {
+                features {
+                    configurationCache = true
+                }
+            }
         }
     }
 }
